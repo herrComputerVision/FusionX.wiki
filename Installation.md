@@ -94,77 +94,10 @@ pip install FusionX
 **Important:** When you run FusionX for the first time, it will automatically download the CellX model to your computer.
 
 - The model is saved to a folder called `.CellX` in your home directory
-- This is a one-time download (approximately 2.4 GB)
+- This is a one-time download (approximately ~400 MB)
 - Ensure you have a stable internet connection for this initial download
 - Subsequent runs will use the cached model
 
-## Verify Installation
-
-To verify that FusionX is installed correctly, run:
-
-```
-python -c "import fusionx; print('FusionX installed successfully!')"
-```
-
-If you see "FusionX installed successfully!" then the installation is complete.
-
-## Alternative Installation Methods
-
-### Install from Source Code
-
-If you want to install FusionX from the source code (for development or to use the latest version):
-
-1. Clone the repository:
-   ```
-   git clone https://github.com/yourusername/fusionx.git
-   cd fusionx
-   ```
-
-2. Create and activate environment:
-   ```
-   conda create -n fusionx python=3.10
-   conda activate fusionx
-   ```
-
-3. Install in editable mode:
-   ```
-   pip install -e .
-   ```
-
-### Using Other Environment Managers
-
-If you prefer not to use Conda, you can use Python's built-in venv:
-
-```
-python3.10 -m venv fusionx_env
-source fusionx_env/bin/activate  # On Windows: fusionx_env\Scripts\activate
-pip install FusionX
-```
-
-## Updating FusionX
-
-To update to the latest version of FusionX:
-
-```
-conda activate fusionx
-pip install --upgrade FusionX
-```
-
-## Uninstalling FusionX
-
-To remove FusionX:
-
-```
-conda activate fusionx
-pip uninstall FusionX
-```
-
-To completely remove the environment:
-
-```
-conda deactivate
-conda remove -n fusionx --all
-```
 
 ## Next Steps
 
