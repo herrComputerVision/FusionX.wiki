@@ -1,62 +1,38 @@
-# Welcome to FusionX Wiki
+# FusionX Wiki
 
-FusionX is an AI-powered image analysis pipeline for automated and robust quantification of cell-to-cell fusion.
+**Automated, standardized quantification of cell-to-cell fusion across diverse systems.**
 
-## What is FusionX?
+FusionX is an AI-powered image-analysis pipeline that detects nuclei, segments cell boundaries, assigns nuclei to cells, and reports the distribution of nuclei per cell — the basis of the fusion index. It is designed to replace slow, subjective manual scoring of fusion assays (viral fusogen–induced syncytia, myoblast fusion, and similar systems) with a fast, reproducible, automated workflow.
 
-Cell-to-cell fusion is the process by which cells merge their plasma membranes to form multinucleated syncytia. This process is fundamental to development, physiology, and disease. FusionX automates the quantification of cell fusion using standard membrane and nuclear dyes, eliminating the need for specialized genetic reporters or manual counting.
+This wiki is the entry point. Use the navigation below to install FusionX, run your first analysis, prepare your images, and interpret the results.
 
-## Key Capabilities
+## 📖 Documentation
 
-**AI-Powered Segmentation**  
-FusionX uses CellX, a fine-tuned Segment Anything Model, to accurately detect cell boundaries of both mono- and multi-nucleated cells.
+- **[How to Acquire Your Data Suitable for FusionX](Acquiring-Data)**
+- **[Prepare Your Data](Preparing-Data)**
+- **[Install](Installation)**
+- **[Quick Start](Quick-Start)**
+- **[Outputs Explained](Outputs-Explained)**
 
-**Nuclear Detection**  
-Integrated Cellpose technology ensures precise nuclear identification and counting within each cell.
+## 📦 Source Code
 
-**Comprehensive Metrics**  
-Extract fusion index, nuclei per cell, cell size, shape parameters, and more from your images.
+FusionX is open source and published on PyPI: https://pypi.org/project/FusionX
 
-**Broad Applicability**  
-Works across diverse experimental systems including viral fusogen-induced fusion and myogenic differentiation.
+To download the package files into a folder on your machine:
 
-## Getting Started
+```bash
+mkdir FusionX && cd FusionX
+pip download FusionX
+```
 
-New to FusionX? Start here:
+This pulls FusionX and its dependencies into the current folder as `.whl`/`.tar.gz` files without installing them. To get just the FusionX source archive (no dependencies):
 
-1. **[Installation Guide](Installation)** - Set up FusionX on your system
-2. **[Quick Start Guide](Quick-Start)** - Run your first analysis
-3. **[Tutorial](Tutorial)** - Step-by-step walkthrough with example data
-4. **[FAQ](FAQ)** - Common questions and answers
+```bash
+pip download FusionX --no-deps --no-binary :all:
+```
 
-## Documentation Sections
+Then unpack the source to inspect or edit the code:
 
-**For Users**
-- [Installation Guide](Installation)
-- [Quick Start Guide](Quick-Start)
-- [Tutorial](Tutorial)
-- [Image Preparation](Image-Preparation)
-- [Understanding Results](Understanding-Results)
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
-
-**Technical Documentation**
-- [System Requirements](System-Requirements)
-- [How FusionX Works](How-It-Works)
-- [Best Practices](Best-Practices)
-- [Performance Tips](Performance-Tips)
-
-**Additional Resources**
-- [Example Datasets](Example-Datasets)
-- [Case Studies](Case-Studies)
-- [Citation & Publication](Citation)
-
-## Need Help?
-
-- Check the [FAQ](FAQ) for common questions
-- Visit [Troubleshooting](Troubleshooting) for technical issues
-- Open an issue on our [[GitHub repository](https://github.com/yourusername/fusionx/issues)](https://github.com/yourusername/fusionx/issues)
-
-## About This Project
-
-FusionX delivers human-level accuracy in fusion quantification, dramatically increases analysis speed, and provides reproducible results across different cell types and experimental conditions. By eliminating subjective manual quantification, FusionX enables standardized, high-throughput analysis of cell fusion.
+```bash
+tar -xzf FusionX-*.tar.gz
+```
