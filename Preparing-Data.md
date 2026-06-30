@@ -1,7 +1,3 @@
-# Prerequisites
-
----
-
 ## File Extension
 
 FusionX only recognises **`.tif`** files. Images saved as `.tiff`, `.png`, `.jpg`, or any other format will not be detected. If your files use a different extension, rename them to `.tif` before running.
