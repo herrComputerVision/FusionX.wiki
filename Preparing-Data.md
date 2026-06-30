@@ -1,7 +1,5 @@
 # Prerequisites
 
-> [Home](Home) · [Installation Guide](Installation) · **[Prerequisites](Prerequisites)** · [Tutorial](Tutorial) · [FAQ](FAQ)
-
 ---
 
 ## File Extension
