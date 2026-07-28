@@ -1,4 +1,4 @@
-= FusionX Wiki
+= FusionX
 
 <b>FusionX quantifies fusion between cells automatically, using one standard method across many systems.</b>
 
