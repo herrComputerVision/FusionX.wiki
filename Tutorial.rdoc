@@ -61,7 +61,7 @@ Three rules follow from this, and they cause most of the problems people hit on 
 
 == 4. Run FusionX
 
-Four short commands: activate the environment you created during {installation}[https://github.com/herrComputerVision/FusionX/wiki/Installation], move into the data folder, check that you are in the right place, then launch.
+Four short commands: activate the environment you created during {installation}[https://github.com/herrComputerVision/FusionX/wiki/Install], move into the data folder, check that you are in the right place, then launch.
 
 <b>Step 1: activate the environment.</b>
 
@@ -73,7 +73,7 @@ Your prompt should now start with <tt>(fusionx)</tt> instead of <tt>(base)</tt>.
 
 <b>Windows</b>
 
-  cd /d "C:\Users\suman\Documents\fusionx_tutorial"
+  cd /d "C:\Users\Documents\fusionx_tutorial"
 
 <b>macOS and Linux</b>
 
