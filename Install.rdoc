@@ -1,0 +1,91 @@
+= Installation
+
+This guide shows you how to install FusionX on Windows, Linux, or macOS.
+
+FusionX runs inside a conda environment. On every system you install Miniconda, create the environment, and then install FusionX. Follow the section for your operating system.
+
+== Before You Start
+
+Make sure you have:
+
+* A computer that runs Windows, Linux, or macOS.
+* An internet connection to download the packages.
+* Administrator or sudo rights to install software.
+* At least 5 GB of free disk space.
+
+== Windows
+
+<b>1. Install Miniconda.</b> Download it from https://www.anaconda.com/download and run the installer, keeping the default options. Skip this step if you already have Miniconda or Anaconda.
+
+<b>2. Open Anaconda Prompt.</b> Search for "Anaconda Prompt" in the Windows search bar and open it. Type every command below into this window.
+
+<b>3. Create the environment.</b> Run the command below, then type y and press Enter when conda asks whether to proceed. This builds an environment named fusionx with Python 3.10.
+
+  conda create -n fusionx python=3.10
+
+<b>4. Activate the environment.</b> Run the command below. Your prompt then starts with (fusionx), which shows the environment is active.
+
+  conda activate fusionx
+
+<b>5. Install FusionX.</b> Run the command below. pip installs FusionX and all its dependencies. This takes about 5 to 10 minutes.
+
+  pip install FusionX
+
+== Linux
+
+<b>1. Install Miniconda.</b> Download the Linux installer from https://www.anaconda.com/download, then run it in your terminal with bash. Match the file name to the version you downloaded. Skip this step if you already have Miniconda or Anaconda.
+
+  bash ~/Downloads/Miniconda3-latest-Linux-x86_64.sh
+
+<b>2. Initialize conda.</b> Run the command below, then close your terminal and open a new one so the change takes effect.
+
+  conda init
+
+<b>3. Create the environment.</b> Run the command below, then type y and press Enter when conda asks whether to proceed. This builds an environment named fusionx with Python 3.10.
+
+  conda create -n fusionx python=3.10
+
+<b>4. Activate the environment.</b> Run the command below. Your prompt then starts with (fusionx), which shows the environment is active.
+
+  conda activate fusionx
+
+<b>5. Install FusionX.</b> Run the command below. pip installs FusionX and all its dependencies. This takes about 5 to 10 minutes.
+
+  pip install FusionX
+
+== macOS
+
+<b>1. Install Miniconda.</b> Download the macOS installer from https://www.anaconda.com/download, double click the .pkg file, and follow the wizard with the default options. Skip this step if you already have Miniconda or Anaconda.
+
+<b>2. Initialize conda.</b> Open your terminal, run the command below, then close it and open a new one so the change takes effect.
+
+  conda init
+
+<b>3. Create the environment.</b> Run the command below, then type y and press Enter when conda asks whether to proceed. This builds an environment named fusionx with Python 3.10.
+
+  conda create -n fusionx python=3.10
+
+<b>4. Activate the environment.</b> Run the command below. Your prompt then starts with (fusionx), which shows the environment is active.
+
+  conda activate fusionx
+
+<b>5. Install FusionX.</b> Run the command below. pip installs FusionX and all its dependencies. This takes about 5 to 10 minutes.
+
+  pip install FusionX
+
+== First Run: FusionX Downloads the CellX Model
+
+The first time you run FusionX, it downloads the CellX model on its own. Keep these points in mind:
+
+* FusionX saves the model to a folder named .CellX in your home directory.
+* The model is about 400 MB, and FusionX downloads it only once.
+* Keep a stable internet connection ready for this first download.
+* Every later run uses the saved model, so FusionX downloads nothing again.
+
+== Next Steps
+
+Once the install finishes, continue to:
+
+* {How to Acquire Your Data Suitable for FusionX}[https://github.com/herrComputerVision/FusionX/wiki/Acquiring-Data]
+* {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data]
+* {Tutorial}[https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial]
