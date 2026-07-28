@@ -1,5 +1,3 @@
-= Prepare Your Data
-
 FusionX finds and runs your experiments automatically, but only when your images follow two rules: the correct file format and the correct file names. This page covers both.
 
 == File Format
