@@ -1,0 +1,200 @@
+= FusionX Tutorial: A Sample Run
+
+This walkthrough takes you from a clean folder to a finished FusionX report with the public tutorial dataset. It covers two small experiments (<tt>Exp1</tt> and <tt>Exp2</tt>), so you can check your installation from start to finish before you point FusionX at your own images.
+
+<b>Dataset:</b> FusionX tutorial dataset, {10.5281/zenodo.19129303}[https://doi.org/10.5281/zenodo.19129303] (CC BY 4.0, 3.3 MB).
+
+== 1. Open a Terminal
+
+You type everything below into a terminal. The way you open one, and which one you open, depends on your operating system. Start here, then keep the same window open for the rest of the tutorial.
+
+=== Windows
+
+Use the <b>Anaconda Prompt</b>, not Command Prompt or PowerShell.
+
+1. Press the Windows key and type <tt>Anaconda Prompt</tt>.
+2. Open <b>Anaconda Prompt (miniconda3)</b>, or <b>(anaconda3)</b> if that is what you installed.
+
+A window opens with <tt>(base)</tt> at the start of the line. That prefix means conda is active, which is what makes the FusionX environment reachable. In a plain Command Prompt or PowerShell window, <tt>conda</tt> is usually not on the path, so every command below fails with <em>"not recognized as an internal or external command"</em>.
+
+=== macOS
+
+Open <b>Terminal</b>. Press <tt>Cmd</tt> and <tt>Space</tt>, type <tt>Terminal</tt>, then press Enter. It also lives in <em>Applications ▸ Utilities</em>.
+
+If your prompt does not show <tt>(base)</tt>, conda was installed without shell initialisation. Activate it by hand, and adjust the path to match your install:
+
+  source ~/miniconda3/bin/activate
+
+=== Linux
+
+Open a terminal.
+
+=== Check That conda Is Working
+
+Whichever system you are on, run:
+
+  conda --version
+
+If it prints a version number, you are ready. If it reports that the command was not found, conda is not installed or not initialised. See {Installation}[https://github.com/herrComputerVision/FusionX/wiki/Installation].
+
+== 2. Download the Sample Data
+
+1. Open the record page: {zenodo.org/records/19129303}[https://zenodo.org/records/19129303].
+2. Scroll to the <b>Files</b> list. It holds four TIFFs: <tt>Exp1_membrane.tif</tt>, <tt>Exp1_nuclei.tif</tt>, <tt>Exp2_membrane.tif</tt>, and <tt>Exp2_nuclei.tif</tt>.
+3. Click <b>Download</b> on each one, or use <b>Download all</b> to get them in a single zip.
+4. Make a new folder called <tt>fusionx_tutorial</tt> somewhere easy to reach. Your Documents folder or Desktop works well.
+5. Move all four TIFFs into that folder. If you downloaded the zip, extract it there first and make sure the TIFFs sit directly inside <tt>fusionx_tutorial</tt>, not in an extra subfolder.
+6. <b>Copy the folder's full path.</b> You use it in section 4. On Windows, click the File Explorer address bar. On macOS, hold <tt>Option</tt>, right click the folder, then choose <em>Copy as Pathname</em>. On Linux, press <tt>Ctrl</tt> and <tt>L</tt>.
+
+Leave the filenames exactly as they are. The next section explains why.
+
+== 3. How FusionX Finds Your Experiments
+
+FusionX does not take input paths as arguments. It scans <b>the directory you launch it from</b> for <tt>.tif</tt> files and pairs them by name:
+
+* A file that ends in <tt>_membrane.tif</tt> is the membrane or boundary channel, for example <tt>Exp1_membrane.tif</tt>.
+* A file that ends in <tt>_nuclei.tif</tt> is the nuclei channel, for example <tt>Exp1_nuclei.tif</tt>.
+
+Everything before <tt>_membrane</tt> or <tt>_nuclei</tt> becomes the experiment name, so the sample data gives you two experiments: <tt>Exp1</tt> and <tt>Exp2</tt>.
+
+Three rules follow from this, and they cause most of the problems people hit on a first run:
+
+* <b>Both halves are required.</b> FusionX skips any experiment that has only a membrane file or only a nuclei file.
+* <b>The suffixes are exact and case sensitive.</b> FusionX does not pick up <tt>Exp1_Nuclei.tif</tt> or <tt>Exp1_nucleus.tif</tt>.
+* <b>Only the current directory is scanned.</b> FusionX ignores subfolders.
+
+== 4. Run FusionX
+
+Four short commands: activate the environment you created during {installation}[https://github.com/herrComputerVision/FusionX/wiki/Installation], move into the data folder, check that you are in the right place, then launch.
+
+<b>Step 1: activate the environment.</b>
+
+  conda activate fusionx
+
+Your prompt should now start with <tt>(fusionx)</tt> instead of <tt>(base)</tt>. Running FusionX outside that environment is the most common setup problem, because Cellpose and the CellX weights are visible only from inside it.
+
+<b>Step 2: change into the data folder</b>, using the path you copied in section 2. Paste it after <tt>cd</tt>. In Anaconda Prompt, a right click pastes.
+
+<b>Windows</b>
+
+  cd /d "C:\Users\suman\Documents\fusionx_tutorial"
+
+<b>macOS and Linux</b>
+
+  cd ~/Documents/fusionx_tutorial
+
+On Windows, you need the <tt>/d</tt> flag if the folder sits on a different drive from the one the prompt opened on, and the quotes matter if any part of the path contains a space.
+
+<b>Step 3: confirm you landed in the right place.</b> This should list four <tt>.tif</tt> files.
+
+<b>Windows</b>
+
+  dir *.tif
+
+<b>macOS and Linux</b>
+
+  ls *.tif
+
+If nothing is listed, you are in the wrong folder. FusionX looks only at the directory you launch it from, so fix this before you go further.
+
+<b>Step 4: launch.</b>
+
+  FusionX
+
+FusionX clears the terminal and prints one line per stage:
+
+  28/07/2026 14:02:11-FusionX: Welcome to FusionX
+  28/07/2026 14:02:11-FusionX: Number of experiment in this path: 2
+  28/07/2026 14:02:13-FusionX: Preprocessing experiments: 2/2
+  28/07/2026 14:03:47-FusionX: Segmenting nuclei: 2/2
+  28/07/2026 14:12:05-FusionX: Segmenting cells: 2/2
+  28/07/2026 14:14:38-FusionX: Validating segmentations: 2/2
+  28/07/2026 14:15:52-FusionX: Exporting results: 2/2
+  28/07/2026 14:15:56-FusionX: Cleaning up
+  28/07/2026 14:15:57-FusionX: Thank you for using FusionX
+
+<tt>Number of experiment in this path: 2</tt> confirms that FusionX found both experiments. If it says <tt>1</tt>, stop and check the filenames.
+
+Timings depend a lot on your hardware. Cell segmentation and nuclei recovery take most of the runtime, and both run much faster on a GPU.
+
+<b>Want a faster first run?</b> Move the <tt>Exp2_*.tif</tt> files into a subfolder before you launch. FusionX then processes <tt>Exp1</tt> only, and you can move them back later.
+
+== 5. What You Get
+
+After the run, the working directory looks like this:
+
+  fusionx_tutorial/
+  ├── Exp1_membrane.tif                    # your inputs, untouched
+  ├── Exp1_nuclei.tif
+  ├── Exp2_membrane.tif
+  ├── Exp2_nuclei.tif
+  ├── Exp1_FusionX_report.csv              # ← main result
+  ├── Exp2_FusionX_report.csv              # ← main result
+  ├── output.log
+  ├── analysis_Exp1/
+  │   ├── Exp1_membrane.tif                # preprocessed copy used by the pipeline
+  │   ├── Exp1_nuclei.tif
+  │   ├── Exp1_cell_nuclei_count.parquet   # one row per cell and nucleus pair
+  │   ├── Exp1_nuclei_instances_COM.tif    # nuclei instance labels
+  │   ├── Exp1_cell_instances.tif          # cell instance labels
+  │   └── Exp1_unassigned_nuclei.tif       # nuclei not assigned to any cell
+  └── analysis_Exp2/
+      └── ...
+
+The cleanup step at the end of the run deletes the intermediate subfolders (<tt>membrane_tiles/</tt>, <tt>nuclei_segmentation/</tt>, <tt>segmentation_validation/</tt>, and <tt>nucleus_centric_cells/</tt>) once FusionX has written out the results above.
+
+== 6. Reading the Report
+
+<tt>Exp1_FusionX_report.csv</tt> holds two tables side by side, separated by two empty columns.
+
+<b>Left block: distribution of nuclei per cell</b>
+
+* <tt>nuclei_per_cell</tt> is the number of nuclei in a cell.
+* <tt>cell_count</tt> is how many cells have that many nuclei.
+* <tt>total_nuclei</tt> is the number of nuclei in those cells.
+
+The last row of this block is labelled <tt>TOTAL</tt> and gives the total cells and the total assigned nuclei.
+
+<b>Right block: detail for each cell</b>
+
+* <tt>cell_id</tt> is the cell instance ID. It matches <tt>*_cell_instances.tif</tt>.
+* <tt>nuclei_ids</tt> lists the nucleus IDs inside that cell, separated by commas.
+* <tt>nuclei_count</tt> is the length of that list.
+
+Here are the first rows of the real <tt>Exp1_FusionX_report.csv</tt>:
+
+  nuclei_per_cell  cell_count  total_nuclei        cell_id  nuclei_ids  nuclei_count
+  1                25          25                  1        "1"         1
+  2                4           8                   2        "3"         1
+  3                1           3                   3        "7"         1
+  5                1           5                   4        "9,12,14"   3
+  10               1           10                  5        "10"        1
+  13               1           13                  6        "11"        1
+  TOTAL            33          64                  7        "13"        1
+                                                   …        …           …
+
+Read the left block like this: <b>Exp1 contains 33 cells that hold 64 assigned nuclei.</b> Twenty five cells are mononucleated and eight are syncytia: four with 2 nuclei, and one each with 3, 5, 10, and 13. The largest is cell 19, which pools 13 nuclei (<tt>33,34,35,36,39,40,42,43,44,45,47,50,51</tt>).
+
+<tt>Exp2_FusionX_report.csv</tt> is built the same way and reports <b>69 cells and 97 nuclei</b>: 58 mononucleated cells, 4 binucleated, 2 with 3 nuclei, 2 with 4, 2 with 5, and one cell with 7.
+
+Three things to expect when you open these files:
+
+* <b>Only observed counts appear.</b> Exp1 jumps from 3 nuclei to 5 because no cell in that image has exactly 4.
+* <b>The two blocks have different lengths.</b> The left block ends at <tt>TOTAL</tt>. The right block keeps going for one row per cell, which is 33 rows for Exp1 and 69 for Exp2, so the cells on the left are blank below the total.
+* <b>Cell IDs are not always consecutive.</b> Exp2 runs from 1 to 71 with gaps, because FusionX drops some candidate cells during validation.
+
+== 7. Inspecting the Images
+
+Open the outputs in Fiji or napari to see what the numbers correspond to:
+
+* <tt>Exp1_cell_instances.tif</tt> draws each cell with its own label value. Load it on top of <tt>Exp1_membrane.tif</tt> and colour it with a random LUT (in Fiji: <em>Image ▸ Lookup Tables ▸ glasbey</em>) to check that FusionX captures syncytia as single objects instead of splitting them apart.
+* <tt>Exp1_nuclei_instances_COM.tif</tt> holds the nuclei instances. It helps you check that Cellpose found roughly the right number of nuclei.
+* <tt>Exp1_unassigned_nuclei.tif</tt> holds the nuclei that never made it into a cell. A handful is normal, but a dense field of them means the membrane segmentation underperformed on that image.
+
+== 8. If Something Goes Wrong
+
+FusionX logs every stage of the run in detail to <tt>output.log</tt>, in the same folder you launched it from. The console shows only the headline progress lines, so that file is the place to look when a run behaves unexpectedly. Search it for <tt>ERROR</tt>, and the first hit is usually the real cause.
+
+FusionX overwrites <tt>output.log</tt> on every run, so copy it aside before you run again. If you open an issue, attach it along with the command you ran.
+
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki].
