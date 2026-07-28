@@ -6,8 +6,6 @@ This walkthrough takes you from a clean folder to a finished FusionX report with
 
 == 1. Open a Terminal
 
-You type everything below into a terminal. The way you open one, and which one you open, depends on your operating system. Start here, then keep the same window open for the rest of the tutorial.
-
 === Windows
 
 Use the <b>Anaconda Prompt</b>, not Command Prompt or PowerShell.
