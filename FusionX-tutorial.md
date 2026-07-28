@@ -1,4 +1,4 @@
-<html><head></head><body><h1>FusionX tutorial</h1>
+<html><head></head><body><h1>FusionX tutorial — a sample run</h1>
 <p>This walkthrough takes you from a clean folder to a finished FusionX report using the
 public tutorial dataset. It covers two small experiments (<code>Exp1</code>, <code>Exp2</code>), so you can
 verify your installation end to end before pointing FusionX at your own images.</p>
@@ -125,14 +125,14 @@ verify your installation end to end before pointing FusionX at your own images.
 
 ## Contents
 
-1. [[Open a terminal](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#1-open-a-terminal)](#1-open-a-terminal)
-2. [[Download the sample data](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#2-download-the-sample-data)](#2-download-the-sample-data)
-3. [[How FusionX finds your experiments](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#3-how-fusionx-finds-your-experiments)](#3-how-fusionx-finds-your-experiments)
-4. [[Run FusionX](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#4-run-fusionx)](#4-run-fusionx)
-5. [[What you get](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#5-what-you-get)](#5-what-you-get)
-6. [[Reading the report](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#6-reading-the-report)](#6-reading-the-report)
-7. [[Inspecting the images](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#7-inspecting-the-images)](#7-inspecting-the-images)
-8. [[If something goes wrong](https://github.com/herrComputerVision/FusionX/wiki/Quick-Start#8-if-something-goes-wrong)](#8-if-something-goes-wrong)
+1. [[Open a terminal](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#1-open-a-terminal)](#1-open-a-terminal)
+2. [[Download the sample data](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#2-download-the-sample-data)](#2-download-the-sample-data)
+3. [[How FusionX finds your experiments](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#3-how-fusionx-finds-your-experiments)](#3-how-fusionx-finds-your-experiments)
+4. [[Run FusionX](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#4-run-fusionx)](#4-run-fusionx)
+5. [[What you get](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#5-what-you-get)](#5-what-you-get)
+6. [[Reading the report](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#6-reading-the-report)](#6-reading-the-report)
+7. [[Inspecting the images](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#7-inspecting-the-images)](#7-inspecting-the-images)
+8. [[If something goes wrong](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#8-if-something-goes-wrong)](#8-if-something-goes-wrong)
 
 ---
 
