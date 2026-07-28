@@ -2,7 +2,7 @@
 
 This walkthrough takes you from a clean folder to a finished FusionX report with the public tutorial dataset. It covers two small experiments (<tt>Exp1</tt> and <tt>Exp2</tt>), so you can check your installation from start to finish before you point FusionX at your own images.
 
-<b>Dataset:</b> FusionX tutorial dataset, {10.5281/zenodo.19129303}[https://doi.org/10.5281/zenodo.19129303] (CC BY 4.0, 3.3 MB).
+<b>Dataset:</b> FusionX tutorial dataset, {10.5281/zenodo.19129303}[https://doi.org/10.5281/zenodo.19129303]
 
 == 1. Open a Terminal
 
