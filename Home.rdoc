@@ -14,9 +14,9 @@ Use the links below to install FusionX, and run your first analysis.
 
 == 📖 Documentation
 
-* {Install}[https://github.com/herrComputerVision/FusionX/wiki/Installation]
+* {Install}[https://github.com/herrComputerVision/FusionX/wiki/Install]
 * {How to Acquire Your Data Suitable for FusionX}[https://github.com/herrComputerVision/FusionX/wiki/Acquiring-Data]
-* {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data]
+* {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Prepare-Your-Data]
 * {Tutorial}[https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial]
 
 == 📦 Source Code
