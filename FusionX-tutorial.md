@@ -4,18 +4,6 @@ public tutorial dataset. It covers two small experiments (<code>Exp1</code>, <co
 verify your installation end to end before pointing FusionX at your own images.</p>
 <p><strong>Dataset:</strong> FusionX tutorial dataset — <a href="https://doi.org/10.5281/zenodo.19129303">10.5281/zenodo.19129303</a> (CC BY 4.0, 3.3 MB)</p>
 <hr>
-<h2>Contents</h2>
-<ol>
-<li><a href="#1-open-a-terminal">Open a terminal</a></li>
-<li><a href="#2-download-the-sample-data">Download the sample data</a></li>
-<li><a href="#3-how-fusionx-finds-your-experiments">How FusionX finds your experiments</a></li>
-<li><a href="#4-run-fusionx">Run FusionX</a></li>
-<li><a href="#5-what-you-get">What you get</a></li>
-<li><a href="#6-reading-the-report">Reading the report</a></li>
-<li><a href="#7-inspecting-the-images">Inspecting the images</a></li>
-<li><a href="#8-if-something-goes-wrong">If something goes wrong</a></li>
-</ol>
-<hr>
 <h2>1. Open a terminal</h2>
 <p>Everything below is typed into a terminal. How you open one — and which one — depends on
 your operating system. Start here, then keep the same window open for the rest of the
@@ -120,19 +108,6 @@ public tutorial dataset. It covers two small experiments (`Exp1`, `Exp2`), so yo
 verify your installation end to end before pointing FusionX at your own images.
 
 **Dataset:** FusionX tutorial dataset — [[10.5281/zenodo.19129303](https://doi.org/10.5281/zenodo.19129303)](https://doi.org/10.5281/zenodo.19129303) (CC BY 4.0, 3.3 MB)
-
----
-
-## Contents
-
-1. [[Open a terminal](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#1-open-a-terminal)](#1-open-a-terminal)
-2. [[Download the sample data](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#2-download-the-sample-data)](#2-download-the-sample-data)
-3. [[How FusionX finds your experiments](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#3-how-fusionx-finds-your-experiments)](#3-how-fusionx-finds-your-experiments)
-4. [[Run FusionX](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#4-run-fusionx)](#4-run-fusionx)
-5. [[What you get](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#5-what-you-get)](#5-what-you-get)
-6. [[Reading the report](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#6-reading-the-report)](#6-reading-the-report)
-7. [[Inspecting the images](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#7-inspecting-the-images)](#7-inspecting-the-images)
-8. [[If something goes wrong](https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial/_edit#8-if-something-goes-wrong)](#8-if-something-goes-wrong)
 
 ---
 
@@ -273,9 +248,8 @@ FusionX clears the terminal and prints one line per stage:
 `Number of experiment in this path: 2` is your confirmation that both experiments were
 found. If it says `1`, stop and check the filenames.
 
-Detailed logs go to `output.log` in the same folder, not to the console. Timings depend
-heavily on your hardware — cell segmentation and nuclei recovery dominate the runtime, and
-both are much faster on a GPU.
+Timings depend heavily on your hardware — cell segmentation and nuclei recovery dominate
+the runtime, and both are much faster on a GPU.
 
 > **Want a faster first run?** Move the `Exp2_*.tif` files into a subfolder before
 > launching. FusionX will then process `Exp1` only, and you can move them back later.
@@ -309,8 +283,6 @@ fusionx_tutorial/
 The cleanup step at the end of the run deletes the intermediate subfolders
 (`membrane_tiles/`, `nuclei_segmentation/`, `segmentation_validation/`,
 `nucleus_centric_cells/`) once the results above have been written out.
-
-`output.log` is overwritten on every run, so copy it aside if you want to keep it.
 
 ---
 
