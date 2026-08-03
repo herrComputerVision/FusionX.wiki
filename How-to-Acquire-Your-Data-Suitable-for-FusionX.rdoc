@@ -1,0 +1,36 @@
+= How to Acquire Your Data Suitable for FusionX
+
+FusionX works best when the cell boundary and the nuclei both come through clearly. This page lists the labels, sample preparation, and imaging settings that worked for us. Treat them as a starting point, and test them on your own cells and microscope.
+
+== Membrane Label
+
+* CellMask stains, DiI, DiO, DiD, wheat germ agglutinin conjugates, and the fixable CellBrite Fix and MemBrite Fix stains all work well. CellX segments the boundary, not a specific fluorophore.
+* Image within about an hour of staining. These dyes internalise over time, and the punctate cytoplasmic signal that follows blurs the boundary.
+* For live imaging over longer periods, use a genetically encoded marker such as mTmG, or a fluorescent protein targeted to the membrane through a CAAX, Lck, or GAP43 motif. These markers do not internalise, so they hold the boundary for the whole experiment.
+
+== Nuclear Label
+
+* Hoechst 33342, DAPI, Hoechst 33258, SPY-DNA, SiR-DNA, DRAQ5, the SYTO series, and the NucSpot Live dyes all work. A histone fusion such as H2B-FP serves the same purpose in stable lines.
+* Keep the two labels in channels that are well separated. Signal that bleeds through from the membrane channel distorts the nuclear masks that generate the prompts.
+
+== Sample Preparation
+
+* Fixed and live cells both work.
+* Keep fixed samples in PBS with calcium and magnesium (PBS++) and image them directly. Mounting media are often incompatible with membrane dyes and degrade the boundary signal.
+
+== Imaging
+
+* Use confocal imaging. Rejecting light that is out of focus sharpens the membrane boundary.
+* Acquire large stitched montages rather than a few single fields. Syncytia spread unevenly across a culture, and sparse sampling misrepresents the fusion index.
+* Run autofocus at every field, on the nuclei channel. Nuclei give a compact, uniform reference, whereas the membrane signal spreads over the cell and focuses poorly.
+
+== Cell Density
+
+* FusionX tolerates dense cultures.
+* If the culture becomes so dense that cells grow on top of one another, expect some bias. A confocal cannot capture the cells that sit beneath others, so it misses them and undercounts the fusion index.
+
+== Before a Full Run
+
+* Test a few fields under different conditions first. Optimal settings vary between cell types and microscopes.
+
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
