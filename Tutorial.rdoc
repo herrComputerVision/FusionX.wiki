@@ -174,4 +174,4 @@ FusionX logs every stage of the run in detail to <tt>output.log</tt>, in the sam
 
 FusionX overwrites <tt>output.log</tt> on every run, so copy it aside before you run again. If you open an issue, attach it along with the command you ran.
 
-Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki].
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki/Hello-World]
