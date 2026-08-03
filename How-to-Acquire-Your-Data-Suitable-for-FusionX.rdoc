@@ -33,4 +33,4 @@ FusionX works best when the cell boundary and the nuclei both come through clear
 
 * Test a few fields under different conditions first. Optimal settings vary between cell types and microscopes.
 
-Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki/Hello-World] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
