@@ -33,4 +33,26 @@ FusionX works best when the cell boundary and the nuclei both come through clear
 
 * Test a few fields under different conditions first. Optimal settings vary between cell types and microscopes.
 
-Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki/Hello-World] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
+== Where FusionX Fails
+
+These examples come from our own imaging, and they show conditions where FusionX fails. They are not an exhaustive list, and you may run into other cases, but they are the ones we saw most often.
+
+=== High Cell Density and Internalised Dye
+
+[[https://raw.githubusercontent.com/herrComputerVision/FusionX/main/Images/out_of_focus_example.png|alt=Composite, membrane, and nuclei panels with unclear boundaries, internalised dye, and out of focus nuclei]]
+
+In box 1 the cell boundary is unclear. In box 2 the dye has moved inside the cells. In box 3 the nuclei are out of focus. These problems come from very high cell density together with dye that has internalised.
+
+=== Nuclei Breaking Down
+
+[[https://raw.githubusercontent.com/herrComputerVision/FusionX/main/Images/dead_nuclei_example.png|alt=Composite, membrane, and nuclei panels showing nuclei breaking down next to an ideal cell boundary]]
+
+In box 1 the nuclei have started to break down. Box 2 shows an ideal labelled cell boundary for comparison. This happens when you image too late, so image earlier to avoid it.
+
+=== Fused Nuclei
+
+[[https://raw.githubusercontent.com/herrComputerVision/FusionX/main/Images/Nuclei_fused_example.png|alt=Composite, membrane, and nuclei panels showing nuclei that have fused]]
+
+In box 1 the nuclei themselves have fused. We saw this often when we imaged at a later time point.
+
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
