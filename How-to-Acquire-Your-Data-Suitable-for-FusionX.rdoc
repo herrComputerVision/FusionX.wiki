@@ -55,4 +55,4 @@ In box 1 the nuclei have started to break down. Box 2 shows an ideal labelled ce
 
 In box 1 the nuclei themselves have fused. We saw this often when we imaged at a later time point.
 
-Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki/Hello-World] or continue to {Prepare Your Data}[https://github.com/herrComputerVision/FusionX/wiki/Preparing-Data].
