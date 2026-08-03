@@ -47,4 +47,4 @@ Here Exp2 has only a membrane file. Its nuclei file is missing, so FusionX runs 
 
 [[https://raw.githubusercontent.com/herrComputerVision/FusionX/main/Images/invalid.png|alt=Invalid folder]]
 
-Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki] or continue to the {Tutorial}[https://github.com/herrComputerVision/FusionX/wiki/FusionX-tutorial].
+Go back to {Home}[https://github.com/herrComputerVision/FusionX/wiki/Hello-World]
