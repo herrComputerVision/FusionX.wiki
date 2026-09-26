@@ -1,6 +1,10 @@
-**FusionX quantifies fusion between cells automatically, using one standard method across many systems.**
+
 
 [![Caution: FusionX needs confocal images taken at the middle plane of the cells, where cell boundaries are clearly distinct from the cytoplasm. Widefield and z-projected images usually fail. If your eyes can't distinguish the cell boundary, FusionX most likely can't either.](https://raw.githubusercontent.com/herrComputerVision/FusionX/main/Images/fusionX_note.png)](https://github.com/herrComputerVision/FusionX/wiki/How-to-Acquire-Your-Data-Suitable-for-FusionX)
+
+
+**FusionX quantifies fusion between cells automatically, using one standard method across many systems.**
+
 
 👉 See [How to Acquire Your Data Suitable for FusionX](https://github.com/herrComputerVision/FusionX/wiki/How-to-Acquire-Your-Data-Suitable-for-FusionX) for details.
 
